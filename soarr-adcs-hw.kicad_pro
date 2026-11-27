@@ -28,7 +28,20 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "multiple_net_names|254000|1295400|e0e6ce1d-82f5-462f-aa82-d4994f307aa2|0200aad2-cbc6-4785-9b02-615941597c4a|/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/83d2777f-47d2-47ea-8757-b1a92e2b1272|/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/83d2777f-47d2-47ea-8757-b1a92e2b1272|/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/83d2777f-47d2-47ea-8757-b1a92e2b1272",
+        ""
+      ],
+      [
+        "multiple_net_names|609600|1219200|360e1854-4889-42b2-b244-54f0ac58a3f4|a190afff-d129-4660-9768-fcfa937a3d60|/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/83d2777f-47d2-47ea-8757-b1a92e2b1272|/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/83d2777f-47d2-47ea-8757-b1a92e2b1272|/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/83d2777f-47d2-47ea-8757-b1a92e2b1272",
+        ""
+      ],
+      [
+        "unconnected_wire_endpoint|1346200|1600200|442d7ded-bfe6-47b8-bfdc-ea83406a5280|00000000-0000-0000-0000-000000000000|/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/83d2777f-47d2-47ea-8757-b1a92e2b1272||",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -429,7 +442,7 @@
         "uuid": "ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d"
       }
     ],
-    "used_designators": "J1-16,U1-16,Y1-2,#PWR1-56,C1-25,R1-11",
+    "used_designators": "JP1,#FLG1-3,L1-3,J1-16,TP1-44,#PWR1-136,D1-21,Y1-2,U1-22,C1-63,FB1,R1-47",
     "variants": []
   },
   "sheets": [
@@ -448,6 +461,10 @@
     [
       "221c6e97-a82a-4f15-b32a-bd99e3d3a356",
       "sensors"
+    ],
+    [
+      "626bf7b2-a600-413c-b3c4-ee5715381c9a",
+      "power_and_stack-connector"
     ]
   ],
   "text_variables": {},
