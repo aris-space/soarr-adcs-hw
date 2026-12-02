@@ -25086,7 +25086,7 @@
 	(footprint "adcs-fp:Pico-Lock_504050-0291"
 		(layer "F.Cu")
 		(uuid "9368b080-7372-402a-91f0-d0bf97f4a802")
-		(at 137.866 156.425)
+		(at 137.944 155.13)
 		(property "Reference" "J11"
 			(at 0 -6 0)
 			(unlocked yes)
@@ -32098,7 +32098,7 @@
 	(footprint "adcs-fp:Pico-Lock_504050-0291"
 		(layer "F.Cu")
 		(uuid "be9ae585-a0ec-4dc5-9032-8d2137cc7be6")
-		(at 147.166 156.425)
+		(at 147.944 155.13)
 		(property "Reference" "J5"
 			(at 0 -6 0)
 			(unlocked yes)
@@ -51193,7 +51193,7 @@
 	(footprint "adcs-fp:Pico-Lock_504050-0491"
 		(layer "B.Cu")
 		(uuid "53c8e3b3-fbe1-4154-9fe8-567b251e630e")
-		(at 103.316 121.615 90)
+		(at 104.486 121.0575 90)
 		(property "Reference" "J7"
 			(at 0 5.5 270)
 			(unlocked yes)
@@ -51730,7 +51730,7 @@
 	(footprint "adcs-fp:Pico-Lock_504050-0491"
 		(layer "B.Cu")
 		(uuid "57c5abbf-7f1f-4278-9c1c-38150baa8e95")
-		(at 103.516 109.215 90)
+		(at 104.486 108.0575 90)
 		(property "Reference" "J10"
 			(at 0 5.5 270)
 			(unlocked yes)
@@ -52267,7 +52267,7 @@
 	(footprint "adcs-fp:Pico-Lock_504050-0491"
 		(layer "B.Cu")
 		(uuid "64a43c99-8a4c-4e4b-b5eb-c03ea2ff1138")
-		(at 179.716 110.015 -90)
+		(at 179.116 108.0575 -90)
 		(property "Reference" "J9"
 			(at 0 5.5 90)
 			(unlocked yes)
@@ -52804,7 +52804,7 @@
 	(footprint "adcs-fp:Pico-Lock_504050-0491"
 		(layer "B.Cu")
 		(uuid "c0b8bb3c-86c3-4663-9d97-d9755e6662e7")
-		(at 179.836 122.165 -90)
+		(at 179.116 121.0575 -90)
 		(property "Reference" "J8"
 			(at 0 5.5 90)
 			(unlocked yes)
@@ -53341,7 +53341,7 @@
 	(footprint "adcs-fp:Pico-Lock_504050-0491"
 		(layer "B.Cu")
 		(uuid "f9e1ca54-940c-4ad3-97d3-a57ce78b2f3e")
-		(at 142.466 155.735 180)
+		(at 142.944 154.73 180)
 		(property "Reference" "J6"
 			(at 0 5.5 0)
 			(unlocked yes)
@@ -53877,7 +53877,7 @@
 	)
 	(gr_line
 		(start 96.716 67.5675)
-		(end 96.716 103.4577)
+		(end 96.716 99.355)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -53897,9 +53897,9 @@
 		(uuid "97000d07-260a-4b22-b052-969dbcf0fec5")
 	)
 	(gr_arc
-		(start 96.716 125.6573)
-		(mid 96.994981 124.983781)
-		(end 97.6685 124.7048)
+		(start 96.716 129.76)
+		(mid 96.994981 129.086481)
+		(end 97.6685 128.8075)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -53909,7 +53909,7 @@
 	)
 	(gr_line
 		(start 96.716 146.5488)
-		(end 96.716 125.6573)
+		(end 96.716 129.76)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -53938,9 +53938,9 @@
 		(uuid "9ac50598-c0b5-41cc-97aa-7900d90708df")
 	)
 	(gr_arc
-		(start 97.6685 104.4102)
-		(mid 96.994981 104.131219)
-		(end 96.716 103.4577)
+		(start 97.6685 100.3075)
+		(mid 96.994981 100.028519)
+		(end 96.716 99.355)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -53949,8 +53949,8 @@
 		(uuid "a7909520-cef2-4aa4-9191-726d7e352ee9")
 	)
 	(gr_line
-		(start 97.6685 104.4102)
-		(end 98.6835 104.4102)
+		(start 97.6685 100.3075)
+		(end 98.6835 100.3075)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -53980,9 +53980,9 @@
 		(uuid "6ab0532b-6d65-43c8-a227-eb1db7e4ffb5")
 	)
 	(gr_arc
-		(start 98.6835 104.4102)
-		(mid 99.357019 104.689181)
-		(end 99.636 105.3627)
+		(start 98.6835 100.3075)
+		(mid 99.357019 100.586481)
+		(end 99.636 101.26)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -53991,8 +53991,8 @@
 		(uuid "9e5a95e0-097b-4f11-a466-d854b1a87888")
 	)
 	(gr_line
-		(start 98.6835 124.7048)
-		(end 97.6685 124.7048)
+		(start 98.6835 128.8075)
+		(end 97.6685 128.8075)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -54001,8 +54001,8 @@
 		(uuid "6ab83376-6d8e-4073-b00f-5811ff036a05")
 	)
 	(gr_line
-		(start 99.636 105.3627)
-		(end 99.636 123.7523)
+		(start 99.636 101.26)
+		(end 99.636 127.855)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -54011,9 +54011,9 @@
 		(uuid "bfe53ec4-78c9-496b-a83f-300f2cd4b71e")
 	)
 	(gr_arc
-		(start 99.636 123.7523)
-		(mid 99.357019 124.425819)
-		(end 98.6835 124.7048)
+		(start 99.636 127.855)
+		(mid 99.357019 128.528519)
+		(end 98.6835 128.8075)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -54190,8 +54190,8 @@
 		(uuid "91c0c49f-a0fe-4a52-8aab-c1d8ee388b78")
 	)
 	(gr_line
-		(start 183.966 105.3627)
-		(end 183.966 123.7523)
+		(start 183.966 101.26)
+		(end 183.966 127.855)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -54200,9 +54200,9 @@
 		(uuid "1eacddfa-0ca9-4e6c-8564-edfc70a2a549")
 	)
 	(gr_arc
-		(start 183.966 105.3627)
-		(mid 184.244981 104.689181)
-		(end 184.9185 104.4102)
+		(start 183.966 101.26)
+		(mid 184.244981 100.586481)
+		(end 184.9185 100.3075)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -54211,9 +54211,9 @@
 		(uuid "404a0f77-2092-4a0e-8bd5-e8566e9b0d64")
 	)
 	(gr_arc
-		(start 184.9185 124.7048)
-		(mid 184.244981 124.425819)
-		(end 183.966 123.7523)
+		(start 184.9185 128.8075)
+		(mid 184.244981 128.528519)
+		(end 183.966 127.855)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -54222,8 +54222,8 @@
 		(uuid "713b6e63-d924-466e-932f-235fd0cf0b00")
 	)
 	(gr_line
-		(start 184.9185 124.7048)
-		(end 185.9335 124.7048)
+		(start 184.9185 128.8075)
+		(end 185.9335 128.8075)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -54243,8 +54243,8 @@
 		(uuid "96d1657d-954c-483b-8854-bad9aa33466b")
 	)
 	(gr_line
-		(start 185.9335 104.4102)
-		(end 184.9185 104.4102)
+		(start 185.9335 100.3075)
+		(end 184.9185 100.3075)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -54253,9 +54253,9 @@
 		(uuid "676c116c-4ff9-4054-af5e-443cece267ce")
 	)
 	(gr_arc
-		(start 185.9335 124.7048)
-		(mid 186.607019 124.983781)
-		(end 186.886 125.6573)
+		(start 185.9335 128.8075)
+		(mid 186.607019 129.086481)
+		(end 186.886 129.76)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -54265,7 +54265,7 @@
 	)
 	(gr_line
 		(start 186.886 67.5675)
-		(end 186.886 103.4577)
+		(end 186.886 99.355)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -54274,9 +54274,9 @@
 		(uuid "99f4b9da-39a6-4ef1-98f3-69bd3de4dbb0")
 	)
 	(gr_arc
-		(start 186.886 103.4577)
-		(mid 186.607019 104.131219)
-		(end 185.9335 104.4102)
+		(start 186.886 99.355)
+		(mid 186.607019 100.028519)
+		(end 185.9335 100.3075)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -54286,7 +54286,7 @@
 	)
 	(gr_line
 		(start 186.886 146.5488)
-		(end 186.886 125.6573)
+		(end 186.886 129.76)
 		(stroke
 			(width 0.1)
 			(type solid)
