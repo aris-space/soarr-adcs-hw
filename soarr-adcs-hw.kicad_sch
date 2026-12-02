@@ -46,13 +46,23 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 142.24) (xy 116.84 121.92)
+			(xy 116.84 142.24) (xy 116.84 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "08894e35-8db5-4f1b-ba71-5df297b247aa")
+	)
+	(wire
+		(pts
+			(xy 179.07 88.9) (xy 190.5 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "091131ea-afb3-4f99-8bc3-ef21de9b705c")
 	)
 	(wire
 		(pts
@@ -106,7 +116,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 124.46) (xy 121.92 124.46)
+			(xy 119.38 127) (xy 121.92 127)
 		)
 		(stroke
 			(width 0)
@@ -184,6 +194,26 @@
 		)
 		(uuid "49332ce8-7af3-472a-8edf-2d7e6a2b087d")
 	)
+	(wire
+		(pts
+			(xy 190.5 144.78) (xy 114.3 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ba37327-652f-4a10-bd39-64404289401f")
+	)
+	(wire
+		(pts
+			(xy 190.5 88.9) (xy 190.5 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66851307-97ea-4599-833c-689583eb1efe")
+	)
 	(bus
 		(pts
 			(xy 92.71 76.2) (xy 115.57 76.2)
@@ -246,7 +276,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 121.92) (xy 121.92 121.92)
+			(xy 116.84 124.46) (xy 121.92 124.46)
 		)
 		(stroke
 			(width 0)
@@ -283,6 +313,16 @@
 			(type default)
 		)
 		(uuid "a2b24dca-ec03-4633-9d77-22eab354e847")
+	)
+	(wire
+		(pts
+			(xy 114.3 121.92) (xy 121.92 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a31ceb53-a229-4672-bad5-520b3628b9e3")
 	)
 	(wire
 		(pts
@@ -446,7 +486,17 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 124.46) (xy 119.38 139.7)
+			(xy 114.3 144.78) (xy 114.3 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0bfc4ca-28d5-4249-a371-c9544209c53c")
+	)
+	(wire
+		(pts
+			(xy 119.38 127) (xy 119.38 139.7)
 		)
 		(stroke
 			(width 0)
@@ -532,16 +582,6 @@
 				(justify right)
 			)
 		)
-		(pin "I2C3{3V3 SDA SCL GND}" bidirectional
-			(at 92.71 78.74 0)
-			(uuid "16817c09-c7bf-43ee-a628-d511ed0bf4f3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "MAG_DRDY" output
 			(at 92.71 83.82 0)
 			(uuid "9b6a4ef2-bbc4-46b4-b52d-69815dc32e86")
@@ -565,6 +605,16 @@
 		(pin "IMU_INT1" output
 			(at 92.71 86.36 0)
 			(uuid "25650978-717d-4105-89e2-e94ef340db52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C3{SDA SCL}" bidirectional
+			(at 92.71 78.74 0)
+			(uuid "ad087605-6bbe-463f-9b2a-8095aa656beb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -639,7 +689,7 @@
 			)
 		)
 		(pin "MTQ_POWER_EN" input
-			(at 121.92 124.46 180)
+			(at 121.92 127 180)
 			(uuid "1a92ffb8-0474-46f9-b9d0-7c8237fca16e")
 			(effects
 				(font
@@ -659,8 +709,18 @@
 			)
 		)
 		(pin "3V3_SENSE_EN" input
-			(at 121.92 121.92 180)
+			(at 121.92 124.46 180)
 			(uuid "91dfc74f-067d-42e3-8f44-18b28c51a305")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3V3_REDUNDANT_SENS_EN" input
+			(at 121.92 121.92 180)
+			(uuid "39696661-f37d-4d48-8d41-833d33bce0fc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -854,16 +914,6 @@
 				(justify left)
 			)
 		)
-		(pin "I2C3{3V3 SDA SCL GND}" bidirectional
-			(at 115.57 78.74 180)
-			(uuid "8363af3a-e4d8-46bf-a22a-77c8d6604275")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "IMU_INT1" input
 			(at 115.57 86.36 180)
 			(uuid "9ebe77f1-9bdd-4721-89ab-08987dc81bd5")
@@ -917,6 +967,26 @@
 		(pin "MTQ_POWER_PG" input
 			(at 115.57 93.98 180)
 			(uuid "43c1e9a9-bea3-4438-a574-9e0d64863f63")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "3V3_REDUNDANT_SENS_EN" output
+			(at 179.07 88.9 0)
+			(uuid "689c79f4-6bea-49a0-8f26-79c10d24b943")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C3{SDA SCL}" bidirectional
+			(at 115.57 78.74 180)
+			(uuid "dab1c436-9a9e-4255-82e8-79f99cfc1947")
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -1463,7 +1463,7 @@
 	)
 	(text "Connector to MTQ"
 		(exclude_from_sim no)
-		(at 162.56 96.774 0)
+		(at 157.48 99.314 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1493,7 +1493,7 @@
 	)
 	(text "Connector to MTQ"
 		(exclude_from_sim no)
-		(at 161.798 155.194 0)
+		(at 157.48 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1583,7 +1583,7 @@
 	)
 	(text "Connector to MTQ"
 		(exclude_from_sim no)
-		(at 162.306 38.354 0)
+		(at 157.48 40.894 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3414,7 +3414,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Module:Maple_Mini"
+		(property "Footprint" "Package_DFN_QFN:MPS_QFN-12_2x2mm_P0.4mm"
 			(at 66.04 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -3912,8 +3912,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "Molex Pico-Lock 504050-0291"
 			(at 148.59 157.4799 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3923,7 +3924,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Pico-Lock_504050-0291_1x02-1MP_P1.50mm_Horizontal"
 			(at 147.32 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -4164,7 +4165,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 125.4252 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -4477,7 +4478,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.82k"
+		(property "Value" "2.7k"
 			(at 92.964 175.006 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4488,7 +4489,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 94.742 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -4666,7 +4667,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Module:Maple_Mini"
+		(property "Footprint" "Package_DFN_QFN:MPS_QFN-12_2x2mm_P0.4mm"
 			(at 66.04 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4935,7 +4936,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 125.4252 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5005,7 +5006,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.82k"
+		(property "Value" "2.7k"
 			(at 92.964 116.586 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5016,7 +5017,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 94.742 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -5514,7 +5515,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 132.08 159.258 90)
 			(hide yes)
 			(show_name no)
@@ -6248,7 +6249,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 125.4252 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -6488,7 +6489,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 132.08 100.838 90)
 			(hide yes)
 			(show_name no)
@@ -6559,8 +6560,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "Molex Pico-Lock 504050-0291"
 			(at 148.59 99.0599 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6570,7 +6572,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Pico-Lock_504050-0291_1x02-1MP_P1.50mm_Horizontal"
 			(at 147.32 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -7516,7 +7518,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 132.08 42.418 90)
 			(hide yes)
 			(show_name no)
@@ -7587,8 +7589,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "Molex Pico-Lock 504050-0291"
 			(at 148.59 40.6399 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7598,7 +7601,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Pico-Lock_504050-0291_1x02-1MP_P1.50mm_Horizontal"
 			(at 147.32 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -7749,7 +7752,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.82k"
+		(property "Value" "2.7k"
 			(at 92.456 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7760,7 +7763,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 94.742 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -7917,7 +7920,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Module:Maple_Mini"
+		(property "Footprint" "Package_DFN_QFN:MPS_QFN-12_2x2mm_P0.4mm"
 			(at 66.04 93.98 0)
 			(hide yes)
 			(show_name no)
