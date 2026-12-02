@@ -709,7 +709,7 @@
         "uuid": "ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d"
       }
     ],
-    "used_designators": "R1-55,U1-23,FB1,C1-65,Y1-2,#PWR1-158,D1-42,TP1-44,J1-16,L1-3,#FLG1-4,JP1",
+    "used_designators": "R1-55,H111-114,L1-3,Y1-2,#PWR1-160,D1-42,U1-23,FB1,C1-65,J1-16,TP1-44,#FLG1-4,JP1",
     "variants": []
   },
   "sheets": [

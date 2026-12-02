@@ -5191,10 +5191,6 @@
 		(at 40.64 165.1)
 		(uuid "a96b351e-063c-4901-b667-924d144f16e4")
 	)
-	(no_connect
-		(at 326.39 57.15)
-		(uuid "defd90d3-36c2-4b8e-9421-42eaec2b4fd5")
-	)
 	(bus_entry
 		(at 34.29 43.18)
 		(size 2.54 2.54)
