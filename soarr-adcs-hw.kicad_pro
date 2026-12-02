@@ -497,8 +497,13 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_footprint_libs": [
+      "Library",
+      "adcs-fp"
+    ],
+    "pinned_symbol_libs": [
+      "adcs-sym"
+    ]
   },
   "meta": {
     "filename": "soarr-adcs-hw.kicad_pro",
@@ -593,25 +598,25 @@
           "group_by": true,
           "label": "Exclude from BOM",
           "name": "${EXCLUDE_FROM_BOM}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from Simulation",
           "name": "${EXCLUDE_FROM_SIM}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from Position Files",
           "name": "${EXCLUDE_FROM_POS_FILES}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -641,6 +646,18 @@
           "group_by": false,
           "label": "Sim.Pins",
           "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S3.3",
+          "name": "KLC_S3.3",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S4.1",
+          "name": "KLC_S4.1",
           "show": false
         }
       ],
@@ -692,7 +709,7 @@
         "uuid": "ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d"
       }
     ],
-    "used_designators": "JP1,#FLG1-4,L1-3,J1-16,Y1-2,D1-41,#PWR1-158,U1-23,C1-65,FB1,TP1-44,R1-55",
+    "used_designators": "R1-55,U1-23,FB1,C1-65,Y1-2,#PWR1-158,D1-41,TP1-44,J1-16,L1-3,#FLG1-4,JP1",
     "variants": []
   },
   "sheets": [

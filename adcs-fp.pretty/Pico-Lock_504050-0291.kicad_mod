@@ -1,0 +1,470 @@
+(footprint "Pico-Lock_504050-0291"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -6 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0899dce8-80e9-4daa-9692-57b041706fc4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Pico-Lock_504050-0291"
+		(at 0 4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b8b1ba7e-1e2b-4869-84f9-d647ec572e38")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "39cf9824-068b-49c1-b5b9-c46a4b9cd405")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e251c63d-a146-4a78-aa9e-9ec3ed232810")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.485 -3.71)
+		(end -1.31 -3.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "847d7b12-32e9-409c-8ca8-e76df282616a")
+	)
+	(fp_line
+		(start -3.485 0.42)
+		(end -3.485 -3.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f664145a-c17b-4ba7-92bd-1168e249333c")
+	)
+	(fp_line
+		(start -2.47 2.61)
+		(end -1.315 2.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d5724d7f-82ef-4212-a02d-0d3262b65b30")
+	)
+	(fp_line
+		(start -1.315 0.61)
+		(end 1.315 0.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d514ee2d-ecf5-4806-8728-1c7ea069b54e")
+	)
+	(fp_line
+		(start -1.315 2.61)
+		(end -1.315 0.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8e80ce9b-e336-4c11-9172-33dfda1f4d28")
+	)
+	(fp_line
+		(start -1.31 -3.71)
+		(end -1.31 -4.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bbf7f5f2-a4cc-4208-a7f1-c977ade50c4a")
+	)
+	(fp_line
+		(start 1.315 0.61)
+		(end 1.315 2.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c682c92c-adbb-427d-83f1-694d5c899851")
+	)
+	(fp_line
+		(start 1.315 2.61)
+		(end 2.47 2.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5f8692b4-1505-498f-a364-30d1ebe63174")
+	)
+	(fp_line
+		(start 3.485 -3.71)
+		(end 1.31 -3.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "90a7c6ee-2e8f-48d0-8142-62ae34ae9b79")
+	)
+	(fp_line
+		(start 3.485 0.42)
+		(end 3.485 -3.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "94beb664-b239-4ef6-9d3b-7465e46065a6")
+	)
+	(fp_line
+		(start -4.48 0.175)
+		(end -3.88 0.175)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f0597580-0fe8-4962-b488-d52afae559fd")
+	)
+	(fp_line
+		(start -4.48 2.985)
+		(end -4.48 0.175)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7fac33a3-0f4b-4493-bf45-1e8870a1f222")
+	)
+	(fp_line
+		(start -3.88 -4.105)
+		(end -1.55 -4.105)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0aed41f4-575b-4b77-90e2-01349669aa60")
+	)
+	(fp_line
+		(start -3.88 0.175)
+		(end -3.88 -4.105)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "252e41e1-9d8d-4177-aa9d-8b0687e5a6da")
+	)
+	(fp_line
+		(start -3.88 2.985)
+		(end -4.48 2.985)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f4474e8c-2295-4f79-bbe9-b4d300a2660c")
+	)
+	(fp_line
+		(start -3.88 3.005)
+		(end -3.88 2.985)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6ffda3fe-160a-4c3c-bc1d-ab970f538d6a")
+	)
+	(fp_line
+		(start -1.55 -4.615)
+		(end 1.55 -4.615)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e811330d-cfa5-4a0f-9947-43779dbb341c")
+	)
+	(fp_line
+		(start -1.55 -4.105)
+		(end -1.55 -4.615)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "26dda20f-ba81-44b6-b595-dd758c4c0597")
+	)
+	(fp_line
+		(start 1.55 -4.615)
+		(end 1.55 -4.105)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d8558219-9b90-4b74-928d-b9fff1988647")
+	)
+	(fp_line
+		(start 1.55 -4.105)
+		(end 3.88 -4.105)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5d1627f9-4cbd-4d0f-9602-8392b51075db")
+	)
+	(fp_line
+		(start 3.88 -4.105)
+		(end 3.88 0.175)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1013d8fb-8164-4b6d-a2ee-f50337bad8f0")
+	)
+	(fp_line
+		(start 3.88 0.175)
+		(end 4.48 0.175)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "219f1f6c-cc0e-4696-9c67-c6b0a1d6a15f")
+	)
+	(fp_line
+		(start 3.88 2.985)
+		(end 3.88 3.005)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9f79809d-3fe8-450d-91fe-3c98f1fbf2b6")
+	)
+	(fp_line
+		(start 3.88 3.005)
+		(end -3.88 3.005)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "216be0b7-6cf8-4d1c-964f-97367b3ba4c0")
+	)
+	(fp_line
+		(start 4.48 0.175)
+		(end 4.48 2.985)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3c942151-435d-43ce-a73f-7598683b418b")
+	)
+	(fp_line
+		(start 4.48 2.985)
+		(end 3.88 2.985)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "926f6263-7987-48ca-80e7-2dce69c19142")
+	)
+	(fp_line
+		(start -3.375 -3.6)
+		(end -3.375 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8669bb0f-ab28-4daf-8c9f-0db19c13efb3")
+	)
+	(fp_line
+		(start -3.375 -3.6)
+		(end 3.375 -3.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "170a2dd1-6569-4264-8f19-949a049e5464")
+	)
+	(fp_line
+		(start -3.375 2.5)
+		(end -1.425 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "271ab37b-bbfe-4a37-bd5d-f9a534e37deb")
+	)
+	(fp_line
+		(start -1.425 0.5)
+		(end 1.425 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9e53ea76-7bf0-4e3b-90aa-cccdd0cbeeb7")
+	)
+	(fp_line
+		(start -1.425 2.5)
+		(end -1.425 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8077c3dc-0ca4-4c3a-8a92-f3ddd64f874b")
+	)
+	(fp_line
+		(start -1.25 -3.6)
+		(end -0.75 -2.892893)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4bd1c449-b473-46b3-a4b3-69bbf24d21ad")
+	)
+	(fp_line
+		(start -0.75 -2.892893)
+		(end -0.25 -3.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1e9859a9-6db5-4064-90f8-048107f3df5d")
+	)
+	(fp_line
+		(start 1.425 0.5)
+		(end 1.425 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b2e76bca-53bb-4ee4-92ea-1fd284beaec9")
+	)
+	(fp_line
+		(start 1.425 2.5)
+		(end 3.375 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dff5f9cd-c574-4138-a461-dd51e1eaa5a7")
+	)
+	(fp_line
+		(start 3.375 -3.6)
+		(end 3.375 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "93af0fc7-bd0e-4c8b-8946-6c7e2539113b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "67209e82-cc9c-4f35-850e-bd2612146e6c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.75 -3.61)
+		(size 0.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "aab17b61-3efb-4908-84c1-ae79e5a6bd9d")
+	)
+	(pad "2" smd roundrect
+		(at 0.75 -3.61)
+		(size 0.6 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "e2ccfeff-5ab0-495c-b9ba-239f2e62d391")
+	)
+	(pad "MP" smd roundrect
+		(at -3.355 1.58)
+		(size 1.25 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "acd98cbf-944d-4470-849a-2cc4f0fae6b7")
+	)
+	(pad "MP" smd roundrect
+		(at 3.355 1.58)
+		(size 1.25 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "800f0d30-9a54-4901-abe0-fa2e7b870b67")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/5040500291.stp"
+		(offset
+			(xyz 0.76 -4.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
