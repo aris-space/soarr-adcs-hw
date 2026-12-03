@@ -3072,6 +3072,12 @@
 		(uuid "1da57a58-b612-437c-b3f9-1e871cfd897d")
 	)
 	(junction
+		(at 175.26 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e9faf54-17ba-4774-924d-d47936abe864")
+	)
+	(junction
 		(at 111.76 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3174,6 +3180,12 @@
 		(uuid "46ee4572-6680-451e-a0e0-92ef780f2014")
 	)
 	(junction
+		(at 175.26 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4989bb1d-4aad-429a-be6e-b8372328a39e")
+	)
+	(junction
 		(at 50.8 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3268,12 +3280,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8da11631-62c4-4000-ae66-4bb79c0da398")
-	)
-	(junction
-		(at 175.26 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "900f7aab-1cde-4ce8-a482-d3df056e29e6")
 	)
 	(junction
 		(at 195.58 86.36)
@@ -3388,12 +3394,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3443be8-5cb6-4f80-b9a9-a75c33d3c580")
-	)
-	(junction
-		(at 175.26 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d39edf43-56e7-4001-93ff-0e3df7ee140d")
 	)
 	(junction
 		(at 73.66 55.88)
@@ -12028,7 +12028,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "adcs-fp:Sen-XY-f"
 			(at 175.26 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -15108,7 +15108,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "adcs-fp:Sen-XY-f"
 			(at 175.26 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -15749,6 +15749,7 @@
 	(symbol
 		(lib_id "Device:L")
 		(at 175.26 135.89 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15756,31 +15757,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a9d27774-ad25-44a5-adb3-2f243014e41a")
 		(property "Reference" "L1"
-			(at 176.53 134.6199 0)
+			(at 179.07 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "L"
-			(at 176.53 137.1599 0)
+			(at 178.054 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "adcs-fp:Sen-Z-f"
 			(at 175.26 135.89 0)
 			(hide yes)
 			(show_name no)

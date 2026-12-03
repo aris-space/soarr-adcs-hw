@@ -1,0 +1,168 @@
+(footprint "Sen-Z-f"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "PNI Sen-Z-f magneto-inductive sensor coil (RM3100), land pattern per PNI Doc 1017252 r03 Fig. 3-6. Pin 1 = polarity indicator side (ZDRVN / ZINN).")
+	(tags "PNI RM3100 Sen-Z-f magnetometer coil")
+	(property "Reference" "REF**"
+		(at 0 -2.6 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b7cd323d-db78-462b-90f7-1ebd7872949a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Sen-Z-f"
+		(at 0 2.9 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ca66fc53-1a02-42e7-85be-5b4852ca2f5d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3edbc8bd-35cf-47b0-bc71-536e5d34b1c1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6503b37c-d573-4870-920c-8f36d5491635")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.94 -1.6)
+		(end 1.94 -1.6)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9ae6bd8e-03ce-4109-962f-a7738d3d5fb4")
+	)
+	(fp_line
+		(start -1.94 1.6)
+		(end 1.94 1.6)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7e05a556-4a5e-494c-b64a-e90dec1a8121")
+	)
+	(fp_circle
+		(center -1.94 2.05)
+		(end -1.81 2.05)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "dcd69b1a-6539-4ac5-8d7d-27782446eceb")
+	)
+	(fp_rect
+		(start -2.85 -1.75)
+		(end 2.85 1.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "abb3b7ef-15dd-4653-93cf-670633f2ce18")
+	)
+	(fp_poly
+		(pts
+			(xy -1.94 -1.49) (xy 1.94 -1.49) (xy 1.94 1.49) (xy -1.44 1.49) (xy -1.94 0.99)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b6d23100-28b7-43e3-a81b-1122c800f503")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c32840e4-4e52-4abf-b21b-6701f77d8706")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" smd roundrect
+		(at -1.03 0)
+		(size 1.66 1.35)
+		(layers "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "e52322e7-d01a-4a58-a697-25d052ac3fe1")
+	)
+	(pad "" smd roundrect
+		(at 1.03 0)
+		(size 1.66 1.35)
+		(layers "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "f481f465-4680-4fda-acf0-1f05e41515d8")
+	)
+	(pad "1" smd roundrect
+		(at -1.4 0)
+		(size 2.4 1.95)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(solder_mask_margin 0.125)
+		(uuid "ee70ebfb-d18d-40e8-a955-d25c49b0a70d")
+	)
+	(pad "2" smd roundrect
+		(at 1.4 0)
+		(size 2.4 1.95)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(solder_mask_margin 0.125)
+		(uuid "282f7047-6212-4e8c-942f-114e30ea7f47")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/Sen-Z-f.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
