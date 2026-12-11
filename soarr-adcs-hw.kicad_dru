@@ -1,0 +1,4 @@
+(version 1)
+(rule "U18 fine pitch"
+  (condition "A.intersectsCourtyard('U18') && B.intersectsCourtyard('U18')")
+  (constraint clearance (min 0.127mm)))

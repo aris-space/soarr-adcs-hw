@@ -1491,6 +1491,26 @@
 		)
 		(uuid "1d76dd07-4cbb-4b7d-bd7c-b92dac8eec0b")
 	)
+	(text "Power consumption of INA: 2.6mA -> 8.6mW"
+		(exclude_from_sim no)
+		(at 132.334 88.138 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "23cf989e-0140-40c1-86f1-6048e7761794")
+	)
+	(text "Power consumption of INA: 2.6mA -> 8.6mW"
+		(exclude_from_sim no)
+		(at 132.842 29.718 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2d2bd473-4bea-4889-8e7e-de5b2bfa7046")
+	)
 	(text "Connector to MTQ"
 		(exclude_from_sim no)
 		(at 157.48 157.48 0)
@@ -1513,15 +1533,15 @@
 	)
 	(text "The measurable current with this\nconfiguration is from + to - 3.3A"
 		(exclude_from_sim no)
-		(at 132.588 147.32 0)
+		(at 132.334 84.836 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "5211dcfc-f448-493a-9fec-6ca8be2b6bc7")
+		(uuid "4a626e5b-e335-4d79-8b79-c849c99983a2")
 	)
-	(text "The resistor at ISET pin encodes a\nmax current of 2.7A, which is the\nmax current that should flow.\nThe bridge limits to this current then."
+	(text "The resistor at ISET pin encodes a\nmax current of 2A, which is the\nmax current that should flow.\nThe bridge limits to this current then."
 		(exclude_from_sim no)
 		(at 80.772 186.182 0)
 		(effects
@@ -1533,7 +1553,7 @@
 	)
 	(text "The measurable current with this\nconfiguration is from + to - 3.3A"
 		(exclude_from_sim no)
-		(at 132.588 30.48 0)
+		(at 132.842 26.416 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1551,7 +1571,7 @@
 		)
 		(uuid "9704bf0c-c650-4f73-95c7-3b437659f416")
 	)
-	(text "The resistor at ISET pin encodes a\nmax current of 2.7A, which is the\nmax current that should flow.\nThe bridge limits to this current then."
+	(text "The resistor at ISET pin encodes a\nmax current of 2A, which is the\nmax current that should flow.\nThe bridge limits to this current then."
 		(exclude_from_sim no)
 		(at 80.01 127.254 0)
 		(effects
@@ -1560,6 +1580,16 @@
 			)
 		)
 		(uuid "9804cf3d-90f1-48e3-849d-05a4e0d812d5")
+	)
+	(text "Power consumption of INA: 2.6mA -> 8.6mW"
+		(exclude_from_sim no)
+		(at 132.08 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a0c39ae2-cee3-4b40-8745-e7867c17cc14")
 	)
 	(text "X MAGNETORQUER"
 		(exclude_from_sim no)
@@ -1570,6 +1600,16 @@
 			)
 		)
 		(uuid "bfb51072-c3f9-4087-bd98-1d61925d3b1b")
+	)
+	(text "The measurable current with this\nconfiguration is from + to - 3.3A"
+		(exclude_from_sim no)
+		(at 132.08 142.748 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c27504d9-df4e-412b-89f8-25243d354c3e")
 	)
 	(text "The magnetorquers are all the same,\njust different orietentations :)"
 		(exclude_from_sim no)
@@ -1591,16 +1631,6 @@
 		)
 		(uuid "d403401a-c826-450c-b697-71286e263ca4")
 	)
-	(text "The measurable current with this\nconfiguration is from + to - 3.3A"
-		(exclude_from_sim no)
-		(at 132.588 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "e1954195-f5ef-4792-ab92-2f06c0adb708")
-	)
 	(text "Z MAGNETORQUER"
 		(exclude_from_sim no)
 		(at 94.488 141.478 0)
@@ -1611,7 +1641,7 @@
 		)
 		(uuid "eccc5134-59c6-4e69-8e00-8ce578d08097")
 	)
-	(text "The resistor at ISET pin encodes a\nmax current of 2.7A, which is the\nmax current that should flow.\nThe bridge limits to this current then."
+	(text "The resistor at ISET pin encodes a\nmax current of 2A, which is the\nmax current that should flow.\nThe bridge limits to this current then."
 		(exclude_from_sim no)
 		(at 80.01 69.088 0)
 		(effects
@@ -1662,6 +1692,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2216dd19-b546-4966-8252-04c48e533d91")
+	)
+	(junction
+		(at 144.78 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f83760c-b1a6-4dfa-a0cc-573b560584c5")
 	)
 	(junction
 		(at 48.26 91.44)
@@ -1728,12 +1764,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "898183c0-0315-450a-b67f-e57e34315639")
-	)
-	(junction
-		(at 144.78 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8e13b917-6d00-4217-9f78-4e7d9c23ec5a")
 	)
 	(junction
 		(at 144.78 172.72)
@@ -3302,6 +3332,83 @@
 		(uuid "fcd022e7-9bf3-4adc-83b9-1b68a449a14c")
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 124.46 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0414d39d-05e1-4257-b96d-a1a816dacf34")
+		(property "Reference" "#PWR0166"
+			(at 124.46 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_MTQ_SENS"
+			(at 123.444 46.736 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 124.46 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9ef247a-57f2-4ec3-8907-e4a35ab92c50")
+		)
+		(instances
+			(project "soarr-adcs-hw"
+				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
+					(reference "#PWR0166")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 48.26 36.83 0)
 		(unit 1)
@@ -3436,7 +3543,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "adcs-fp:MP6550A"
 			(at 66.04 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -3610,6 +3717,83 @@
 			(project "soarr-adcs-hw"
 				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
 					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 124.46 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a7b3d3c-f837-47a1-9d38-b1f9dea976c7")
+		(property "Reference" "#PWR0167"
+			(at 124.46 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_MTQ_SENS"
+			(at 123.444 105.156 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 124.46 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e6f1e6f-a29c-494f-b0ce-561fa56478d3")
+		)
+		(instances
+			(project "soarr-adcs-hw"
+				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
+					(reference "#PWR0167")
 					(unit 1)
 				)
 			)
@@ -3798,83 +3982,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 124.46 167.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "183da8f4-8880-4813-91d3-87aaf58dd5a9")
-		(property "Reference" "#PWR042"
-			(at 124.46 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3_SENSE"
-			(at 123.444 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 124.46 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "78a1e689-99a5-4c7a-8cb9-4bdc68de7000")
-		)
-		(instances
-			(project "soarr-adcs-hw"
-				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
-					(reference "#PWR042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 48.26 153.67 0)
 		(unit 1)
@@ -3972,6 +4079,83 @@
 			(project "soarr-adcs-hw"
 				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
 					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 144.78 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1bb41c84-84c8-420e-8df5-eedb080ee5b4")
+		(property "Reference" "#PWR0170"
+			(at 144.78 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_MTQ_SENS"
+			(at 143.764 178.816 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 144.78 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ac03e6e-2a8e-40c9-a6ec-8d359a4c9ddb")
+		)
+		(instances
+			(project "soarr-adcs-hw"
+				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
+					(reference "#PWR0170")
 					(unit 1)
 				)
 			)
@@ -4698,7 +4882,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.7k"
+		(property "Value" "2.49k"
 			(at 92.964 175.006 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4774,6 +4958,85 @@
 			(project "soarr-adcs-hw"
 				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
 					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 144.78 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "45139ab8-1cb6-45a5-aba2-65a9f8c6d6cc")
+		(property "Reference" "#PWR0163"
+			(at 144.78 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 144.78 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 144.78 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57cbd0b2-6924-4ded-a073-9014fec84217")
+		)
+		(instances
+			(project "soarr-adcs-hw"
+				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
+					(reference "#PWR0163")
 					(unit 1)
 				)
 			)
@@ -4931,7 +5194,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "adcs-fp:MP6550A"
 			(at 66.04 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5026,85 +5289,6 @@
 			(project "soarr-adcs-hw"
 				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
 					(reference "U11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 144.78 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5191d254-a4db-46b2-bc73-7fb300eb8dc1")
-		(property "Reference" "#PWR028"
-			(at 144.78 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3_SENSE"
-			(at 147.32 64.7699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 144.78 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "10691172-771c-4b63-a5ab-5437bb051f9a")
-		)
-		(instances
-			(project "soarr-adcs-hw"
-				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
-					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -5314,7 +5498,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.7k"
+		(property "Value" "2.49k"
 			(at 92.964 116.586 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5825,83 +6009,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 124.46 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "827d5643-1ee5-4cec-a66d-8abee3589880")
-		(property "Reference" "#PWR026"
-			(at 124.46 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3_SENSE"
-			(at 123.444 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 124.46 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8e5896df-072f-4cc6-bb48-65125493361b")
-		)
-		(instances
-			(project "soarr-adcs-hw"
-				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 132.08 157.48 90)
 		(unit 1)
@@ -6005,7 +6112,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 144.78 124.46 0)
+		(at 124.46 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6013,9 +6120,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "96405200-144d-46e2-947e-0411cb9b0ce2")
-		(property "Reference" "#PWR039"
-			(at 144.78 128.27 0)
+		(uuid "8eeb5028-0294-4af8-b313-c645e4bbefd3")
+		(property "Reference" "#PWR0169"
+			(at 124.46 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6025,8 +6132,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3_SENSE"
-			(at 143.764 120.65 0)
+		(property "Value" "+3V3_MTQ_SENS"
+			(at 123.444 163.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6036,7 +6143,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 124.46 0)
+			(at 124.46 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6047,7 +6154,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 124.46 0)
+			(at 124.46 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6058,7 +6165,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 144.78 124.46 0)
+			(at 124.46 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6069,12 +6176,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "254a0b81-912a-409e-9f34-c1eba8fb8404")
+			(uuid "67020199-10ac-4a08-8dac-7dd0e7382276")
 		)
 		(instances
 			(project "soarr-adcs-hw"
 				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
-					(reference "#PWR039")
+					(reference "#PWR0169")
 					(unit 1)
 				)
 			)
@@ -6717,6 +6824,83 @@
 			(project "soarr-adcs-hw"
 				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
 					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 144.78 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b196f08c-13f0-4f7a-b623-e3823f7d74c2")
+		(property "Reference" "#PWR0168"
+			(at 144.78 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_MTQ_SENS"
+			(at 143.764 120.396 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 144.78 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60ec5d27-33e9-4b88-a068-487afee76ae4")
+		)
+		(instances
+			(project "soarr-adcs-hw"
+				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
+					(reference "#PWR0168")
 					(unit 1)
 				)
 			)
@@ -7476,85 +7660,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 144.78 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d1ee8dcb-f896-4484-ad70-c35968981fc3")
-		(property "Reference" "#PWR025"
-			(at 144.78 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 144.78 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 144.78 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "36dcb78f-a815-4fa9-9eb1-4bc5ed44d5cc")
-		)
-		(instances
-			(project "soarr-adcs-hw"
-				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
-					(reference "#PWR025")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 40.64 99.06 0)
 		(unit 1)
 		(body_style 1)
@@ -7705,6 +7810,83 @@
 			(project "soarr-adcs-hw"
 				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
 					(reference "#PWR0106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 144.78 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e3c048b5-d541-4387-8e88-6a7a8205bb85")
+		(property "Reference" "#PWR0165"
+			(at 144.78 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_MTQ_SENS"
+			(at 143.764 61.976 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 144.78 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e81b08a8-303c-4259-af72-481d0516cb61")
+		)
+		(instances
+			(project "soarr-adcs-hw"
+				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
+					(reference "#PWR0165")
 					(unit 1)
 				)
 			)
@@ -7941,83 +8123,6 @@
 			(project "soarr-adcs-hw"
 				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
 					(reference "#PWR041")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 144.78 182.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ec844d9c-1afa-4e18-bddc-56c1660812ea")
-		(property "Reference" "#PWR047"
-			(at 144.78 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3_SENSE"
-			(at 143.764 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 144.78 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b480ecdf-55d3-452e-b319-d58d3f12fbd3")
-		)
-		(instances
-			(project "soarr-adcs-hw"
-				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
-					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -8434,7 +8539,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.7k"
+		(property "Value" "2.49k"
 			(at 92.456 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8516,83 +8621,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 124.46 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f933e6de-dbe3-4ea3-ba14-bba4510d3d16")
-		(property "Reference" "#PWR037"
-			(at 124.46 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3_SENSE"
-			(at 123.444 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 124.46 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "585aec5e-21e7-4a5a-a149-2fffe5899a7a")
-		)
-		(instances
-			(project "soarr-adcs-hw"
-				(path "/ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d/9ff09e9e-0377-4752-aae3-7af5e23466ab"
-					(reference "#PWR037")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "adcs-sym:MP6550A")
 		(at 66.04 93.98 0)
 		(unit 1)
@@ -8624,7 +8652,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "adcs-fp:MP6550A"
 			(at 66.04 93.98 0)
 			(hide yes)
 			(show_name no)
