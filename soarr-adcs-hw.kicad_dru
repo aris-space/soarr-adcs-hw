@@ -2,3 +2,13 @@
 (rule "U18 fine pitch"
   (condition "A.intersectsCourtyard('U18') && B.intersectsCourtyard('U18')")
   (constraint clearance (min 0.127mm)))
+(rule "U17 fine pitch"
+  (condition "A.intersectsCourtyard('U17') && B.intersectsCourtyard('U17')")
+  (constraint clearance (min 0.127mm)))
+
+(rule "stacked headers J15 J16"
+  (condition "(A.Reference == 'J15' && B.Reference == 'J16') || (A.Reference == 'J16' && B.Reference == 'J15')")
+  (constraint courtyard_clearance (min -20mm)))
+
+(rule "one thermal spoke is enough"
+  (constraint min_resolved_spokes 1))
