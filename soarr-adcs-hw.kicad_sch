@@ -1018,26 +1018,6 @@
 				(justify left top)
 			)
 		)
-		(pin "CANA{L H}" bidirectional
-			(at 148.59 119.38 90)
-			(uuid "d2dd403e-debc-40eb-8791-368a318fbb8f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "CANB{L H}" bidirectional
-			(at 151.13 119.38 90)
-			(uuid "eccbb454-bb30-4790-9a5f-cab5842966b0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "MTQ_POWER_EN" input
 			(at 121.92 137.16 180)
 			(uuid "1a92ffb8-0474-46f9-b9d0-7c8237fca16e")
@@ -1141,6 +1121,26 @@
 		(pin "PRIM_SENS_F" output
 			(at 175.26 142.24 0)
 			(uuid "1603e7da-191f-486e-b1a0-92eda690673c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CANA{+ -}" bidirectional
+			(at 148.59 119.38 90)
+			(uuid "005c6bfd-e433-4632-a1d8-4c0a2e9c59e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CANB{+ -}" bidirectional
+			(at 151.13 119.38 90)
+			(uuid "458292dd-7b57-4e79-ba2f-0c54ea81cf22")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1262,26 +1262,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "CANB{L H}" bidirectional
-			(at 151.13 99.06 270)
-			(uuid "aa5339fa-a4ec-428f-ba6f-0643747f5f6b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CANA{L H}" bidirectional
-			(at 148.59 99.06 270)
-			(uuid "e3bf4e0a-e11e-405a-a939-ca1d6873102e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "SUN_SENSE[0..4]" input
@@ -1477,6 +1457,26 @@
 		(pin "PRIM_SENS_F" input
 			(at 115.57 96.52 180)
 			(uuid "01a65f4f-127a-49ff-b820-f5bf74ed186c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CANA{+ -}" bidirectional
+			(at 148.59 99.06 270)
+			(uuid "4ef33218-23ab-415f-9931-b7da7de218b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CANB{+ -}" bidirectional
+			(at 151.13 99.06 270)
+			(uuid "9303ffe5-3a32-40ce-83f9-e46b154f973e")
 			(effects
 				(font
 					(size 1.27 1.27)

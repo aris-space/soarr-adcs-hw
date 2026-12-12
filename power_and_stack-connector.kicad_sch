@@ -6346,7 +6346,7 @@
 		)
 		(uuid "fddd00ed-8b02-498c-9e0c-12de26eba3ab")
 	)
-	(label "CANB.H"
+	(label "CANB.+"
 		(at 175.26 43.18 0)
 		(effects
 			(font
@@ -6356,7 +6356,7 @@
 		)
 		(uuid "0a7ba64b-97d0-41a5-8226-4b178b9e3de8")
 	)
-	(label "CANB.L"
+	(label "CANB.-"
 		(at 175.26 40.64 0)
 		(effects
 			(font
@@ -6366,7 +6366,7 @@
 		)
 		(uuid "57a06c51-7e8a-4375-9b8a-30d4328a60c1")
 	)
-	(label "CANA.L"
+	(label "CANA.-"
 		(at 154.94 40.64 0)
 		(effects
 			(font
@@ -6376,7 +6376,7 @@
 		)
 		(uuid "900579da-c556-45ac-b9b9-25224b773eb2")
 	)
-	(label "CANA.H"
+	(label "CANA.+"
 		(at 154.94 43.18 0)
 		(effects
 			(font
@@ -6441,7 +6441,7 @@
 		)
 		(uuid "2d652455-21ba-4309-b59a-c49d4f40a24c")
 	)
-	(hierarchical_label "CANA{L H}"
+	(hierarchical_label "CANA{+ -}"
 		(shape bidirectional)
 		(at 139.7 38.1 180)
 		(effects
@@ -6463,7 +6463,7 @@
 		)
 		(uuid "4e935ed9-be13-4d1b-a218-f0b9947e7457")
 	)
-	(hierarchical_label "CANB{L H}"
+	(hierarchical_label "CANB{+ -}"
 		(shape bidirectional)
 		(at 198.12 38.1 0)
 		(effects
