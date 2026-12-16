@@ -492,7 +492,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -722,7 +722,7 @@
         "uuid": "ebb74f73-7a7d-4c27-938f-d8d3bfb37b2d"
       }
     ],
-    "used_designators": "JP1,#FLG1-6,J1-16,U1-27,C1-73,FB1,Y1-2,D1-43,#PWR1-190,TP1-44,L1-3,H111-114,R1-68",
+    "used_designators": "JP1,#FLG1-6,J1-26,U1-35,C1-89,FB1,Y1-2,D1-60,#PWR1-247,TP1-44,L1-6,H111-114,R1-85",
     "variants": []
   },
   "sheets": [
@@ -744,7 +744,11 @@
     ],
     [
       "626bf7b2-a600-413c-b3c4-ee5715381c9a",
-      "power_and_stack-connector"
+      "power"
+    ],
+    [
+      "d1e1b5c1-84a6-4d25-9944-7e8de56b7a53",
+      "stack-connector"
     ]
   ],
   "text_variables": {},
