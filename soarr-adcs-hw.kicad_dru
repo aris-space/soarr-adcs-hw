@@ -20,3 +20,7 @@
 (rule "CANB Skew"
   (condition "A.NetName == '*CANB.?'")
   (constraint skew (max 2mm)))
+
+(rule "mounting hole courtyard"
+  (condition "A.Reference == 'H11*' && B.Type == 'Footprint'")
+  (constraint courtyard_clearance (min -5mm)))
