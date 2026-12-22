@@ -7425,7 +7425,7 @@
 				)
 			)
 		)
-		(property "Description" "5V MTQ"
+		(property "Description" "5V"
 			(at 86.36 86.36 0)
 			(hide yes)
 			(show_name no)
