@@ -5760,7 +5760,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "ILM"
 			(at 91.44 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -14626,7 +14626,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "MTQ_PG"
 			(at 101.6 48.26 0)
 			(hide yes)
 			(show_name no)

@@ -4845,16 +4845,6 @@
 				(justify right)
 			)
 		)
-		(pin "I2C1{3V3 SDA SCL GND}" bidirectional
-			(at 91.44 86.36 0)
-			(uuid "518b3b4f-110e-41fe-8a74-2f01206fc912")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "MAG_DRDY" output
 			(at 91.44 93.98 0)
 			(uuid "9b6a4ef2-bbc4-46b4-b52d-69815dc32e86")
@@ -4888,6 +4878,16 @@
 		(pin "I2C3{SDA SCL}" bidirectional
 			(at 91.44 88.9 0)
 			(uuid "ad087605-6bbe-463f-9b2a-8095aa656beb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C1{SDA SCL}" bidirectional
+			(at 91.44 86.36 0)
+			(uuid "330cda25-bee4-4683-b866-701e14271118")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5059,16 +5059,6 @@
 				(justify left)
 			)
 		)
-		(pin "I2C1{3V3 SDA SCL GND}" bidirectional
-			(at 116.84 86.36 180)
-			(uuid "bfee28cc-5cec-4165-aae1-85c264f4c83c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "IMU_INT1" input
 			(at 116.84 96.52 180)
 			(uuid "9ebe77f1-9bdd-4721-89ab-08987dc81bd5")
@@ -5197,6 +5187,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "I2C1{SDA SCL}" bidirectional
+			(at 116.84 86.36 180)
+			(uuid "cf314f17-7eab-44c8-890a-b61353f408a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
